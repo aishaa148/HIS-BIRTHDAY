@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="particles"></div>
+
+    <!-- LOCK SCREEN -->
+    <section class="page active" id="lockPage">
+
+        <div class="lock-card">
+
+            <img src="https://i.imgur.com/qZ7Q5jT.jpeg"
+                class="profile-pic"
+                onclick="showHint()">
+
+            <h1>LOCKED</h1>
+
+            <p class="hint-text">
+                Hint: Click on picture to know password
+            </p>
+
+            <p id="hint"></p>
+
+            <div id="display">----</div>
+
+            <div class="keypad">
+
+                <button onclick="addDigit('1')">1</button>
+                <button onclick="addDigit('2')">2</button>
+                <button onclick="addDigit('3')">3</button>
+
+                <button onclick="addDigit('4')">4</button>
+                <button onclick="addDigit('5')">5</button>
+                <button onclick="addDigit('6')">6</button>
+
+                <button onclick="addDigit('7')">7</button>
+                <button onclick="addDigit('8')">8</button>
+                <button onclick="addDigit('9')">9</button>
+
+                <button onclick="deleteDigit()">⌫</button>
+                <button onclick="addDigit('0')">0</button>
+                <button onclick="unlock()">✓</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOMETHING SPECIAL -->
+    <section class="page" id="specialPage">
+
+        <div class="special-box">
+
+            <div class="teddy">🧸</div>
+
+            <h1>Something Special For You 🤎</h1>
+
+            <p>
+                A little surprise made with lots of love,
+                just for your birthday.
+            </p>
+
+            <div class="loader"></div>
+
+        </div>
+
+    </section>
+
+    <!-- SPECIAL DAY -->
+    <section class="page" id="dayPage">
+
+        <div class="content-box">
+
+            <div class="teddy">🧸</div>
+
+            <h1>It's Your Special Day 🎂</h1>
+
+            <p>
+                I made this special for you ❤️
+            </p>
+
+            <button onclick="nextPage('agePage')">
+                Start
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- AGE PAGE -->
+    <section class="page" id="agePage">
+
+        <div class="content-box">
+
+            <div class="teddy">🧸</div>
+
+            <h1>Happy Birthday, My Boy 🤎</h1>
+
+            <h2>You Have Completed</h2>
+
+            <div class="age-grid">
+
+                <div class="age-item">
+                    <h3>Years</h3>
+                    <span>21</span>
+                </div>
+
+                <div class="age-item">
+                    <h3>Months</h3>
+                    <span>0</span>
+                </div>
+
+                <div class="age-item">
+                    <h3>Days</h3>
+                    <span>0</span>
+                </div>
+
+            </div>
+
+            <button onclick="nextPage('memoryPage')">
+                Next
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="page" id="memoryPage">
+
+        <div class="content-box">
+
+            <h1>Special Memories 📸</h1>
+
+            <div class="memory-grid">
+
+                <div class="photo-card">
+                    <img src="https://picsum.photos/300/400?random=1">
+                </div>
+
+                <div class="photo-card">
+                    <img src="https://picsum.photos/300/400?random=2">
+                </div>
+
+                <div class="photo-card">
+                    <img src="https://picsum.photos/300/400?random=3">
+                </div>
+
+                <div class="photo-card">
+                    <img src="https://picsum.photos/300/400?random=4">
+                </div>
+
+            </div>
+
+            <button onclick="nextPage('letterPage')">
+                Message
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- LETTER PAGE -->
+    <section class="page" id="letterPage">
+
+        <div class="content-box">
+
+            <h1>A Letter Just For You 💌</h1>
+
+            <div class="envelope">
+                ✉️
+            </div>
+
+            <button onclick="openLetter()">
+                Open Letter
+            </button>
+
+            <div id="letterBox">
+
+                <p>
+                    Happy Birthday ❤️
+                    <br><br>
+
+                    Today is all about celebrating the wonderful
+                    person you are.
+
+                    Thank you for every smile,
+                    every laugh,
+                    every memory,
+                    and every moment.
+
+                    I hope this year brings you happiness,
+                    success, peace, and everything
+                    your heart desires.
+
+                    You mean so much to me,
+                    and I am grateful for you every day.
+
+                    Happy 21st Birthday, my boy. 🤎🎂
+                </p>
+
+                <div class="letter-buttons">
+
+                    <button onclick="celebrate()">
+                        Celebrate 🎉
+                    </button>
+
+                    <button onclick="location.reload()">
+                        Restart 🔄
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div id="celebration"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
